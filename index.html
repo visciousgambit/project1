@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dan Ward Best Countries</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.goodapis.com">
+    <link rel="preconnect" href="https:;;fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,
+    wght@0,6..12,200..1000;1,6..12,200..1000&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <h1>Where in The World</h1>
+                </div>
+
+                <button id="dark-mode-button" class="dark-mode-button">
+                    <i class="ri-moon-line"></i> Dark Mode
+                </button>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <div class="user-inputs">
+                <div class="search-bar">
+                    <i class="ri-search-line"></i>
+                    <input type="text" id="search-input" 
+                    placeholder="Search for a Country..">
+                </div>
+
+
+                <div class="select-box">
+                    <select name="filter-input" id="filter-input">
+                        <option value="All Regions">All Regions</option>
+                        <option value="Africa">Africa</option>
+                        <option value="Americas">Americas</option>
+                        <option value="Antarctic">Antarctic</option>
+                        <option value="Asia">Asia</option>
+                        <option value="Europe">Europe</option>
+                        <option value="Oceania">Oceania</option>
+                    </select>
+                </div>
+            </div>
+
+            <div id="country-list-container" class="country-list-container"></div>
+
+            <div id="country-detail-container" class="country-detail-countainer">
+                
+            </div>
+
+        </div>
+    </main>
+
+    <script src="main.js"></script>
+</body>
+</html>
